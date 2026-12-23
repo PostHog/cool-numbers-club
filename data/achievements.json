@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T06:10:00.105Z",
+  "generatedAt": "2026-12-23T06:09:19.564Z",
   "repo": "posthog/posthog",
-  "highestPr": 150512,
+  "highestPr": 150528,
   "stats": {
     "total": 137,
     "claimed": 53,
@@ -22,7 +22,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 49488,
+      "toGo": 49472,
       "why": "future"
     },
     {
@@ -35,7 +35,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 71710,
+      "toGo": 71694,
       "why": "future"
     },
     {
@@ -48,7 +48,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 99488,
+      "toGo": 99472,
       "why": "future"
     },
     {
@@ -61,7 +61,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 111632,
+      "toGo": 111616,
       "why": "future"
     }
   ],
@@ -2277,7 +2277,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 49488,
+      "toGo": 49472,
       "why": "future"
     },
     {
@@ -2290,7 +2290,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 71710,
+      "toGo": 71694,
       "why": "future"
     },
     {
@@ -2303,7 +2303,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 99488,
+      "toGo": 99472,
       "why": "future"
     },
     {
@@ -2316,7 +2316,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 111632,
+      "toGo": 111616,
       "why": "future"
     },
     {
@@ -2329,7 +2329,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 149488,
+      "toGo": 149472,
       "why": "future"
     },
     {
@@ -2343,7 +2343,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 163647,
+      "toGo": 163631,
       "why": "future"
     },
     {
@@ -2356,7 +2356,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 182821,
+      "toGo": 182805,
       "why": "future"
     },
     {
@@ -2369,7 +2369,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 199488,
+      "toGo": 199472,
       "why": "future"
     },
     {
@@ -2383,7 +2383,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 212368,
+      "toGo": 212352,
       "why": "future"
     },
     {
@@ -2396,7 +2396,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 249488,
+      "toGo": 249472,
       "why": "future"
     },
     {
@@ -2409,7 +2409,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 293932,
+      "toGo": 293916,
       "why": "future"
     },
     {
@@ -2422,7 +2422,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 299488,
+      "toGo": 299472,
       "why": "future"
     },
     {
@@ -2435,7 +2435,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 349488,
+      "toGo": 349472,
       "why": "future"
     },
     {
@@ -2448,7 +2448,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 373776,
+      "toGo": 373760,
       "why": "future"
     },
     {
@@ -2461,7 +2461,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 399488,
+      "toGo": 399472,
       "why": "future"
     },
     {
@@ -2474,7 +2474,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 405043,
+      "toGo": 405027,
       "why": "future"
     },
     {
@@ -2487,7 +2487,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 449488,
+      "toGo": 449472,
       "why": "future"
     },
     {
@@ -2501,7 +2501,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 477806,
+      "toGo": 477790,
       "why": "future"
     },
     {
@@ -2514,7 +2514,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 499488,
+      "toGo": 499472,
       "why": "future"
     },
     {
@@ -2527,7 +2527,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 503809,
+      "toGo": 503793,
       "why": "future"
     },
     {
@@ -2540,7 +2540,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 516154,
+      "toGo": 516138,
       "why": "future"
     },
     {
@@ -2554,7 +2554,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 526255,
+      "toGo": 526239,
       "why": "future"
     },
     {
@@ -2568,7 +2568,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 546457,
+      "toGo": 546441,
       "why": "future"
     },
     {
@@ -2581,7 +2581,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 549488,
+      "toGo": 549472,
       "why": "future"
     },
     {
@@ -2594,7 +2594,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 599488,
+      "toGo": 599472,
       "why": "future"
     },
     {
@@ -2607,7 +2607,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 627265,
+      "toGo": 627249,
       "why": "future"
     },
     {
@@ -2620,7 +2620,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 649488,
+      "toGo": 649472,
       "why": "future"
     },
     {
@@ -2633,7 +2633,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 699488,
+      "toGo": 699472,
       "why": "future"
     },
     {
@@ -2646,7 +2646,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 738376,
+      "toGo": 738360,
       "why": "future"
     },
     {
@@ -2659,7 +2659,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 749488,
+      "toGo": 749472,
       "why": "future"
     },
     {
@@ -2672,7 +2672,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 799488,
+      "toGo": 799472,
       "why": "future"
     },
     {
@@ -2685,7 +2685,7 @@
       "points": 50,
       "claimed": false,
       "future": true,
-      "toGo": 849487,
+      "toGo": 849471,
       "why": "future"
     },
     {
@@ -2698,7 +2698,7 @@
       "points": 1000,
       "claimed": false,
       "future": true,
-      "toGo": 849488,
+      "toGo": 849472,
       "why": "future"
     }
   ],
